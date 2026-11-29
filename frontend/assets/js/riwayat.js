@@ -1,6 +1,4 @@
-/* ============================================================
-   NutriFish SPK — Logika Riwayat
-   ============================================================ */
+
 document.addEventListener("DOMContentLoaded", () => {
   let allHistory = NF.getHistory();
   let filtered = [...allHistory];
@@ -10,23 +8,27 @@ document.addEventListener("DOMContentLoaded", () => {
   const $search = document.getElementById("history-search");
   const $sort = document.getElementById("history-sort");
 
-  /* ---------- Summary ---------- */
+
   function renderSummary() {
     const total = allHistory.length;
 
-    // top fish
     const counts = {};
     allHistory.forEach(h => {
-      const winner = normalizeResult(h.result)?.list?.[0];
-      const name = winner?.nama || winner?.name;
-      if (name) counts[name] = (counts[name] || 0) + 1;
+      const norm = normalizeResult(h.result);
+      if (norm && norm.list.length > 0) {
+        const winner = adaptFish(norm.list[0], 1);
+        const name = winner.nama;
+        if (name && name !== "Ikan Tanpa Nama") {
+          counts[name] = (counts[name] || 0) + 1;
+        }
+      }
     });
     const topFish = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0] || "-";
 
-    // % valid CR
+    // Hitung persentase matriks valid (CR < 0.1)
     const valid = allHistory.filter(h => {
-      const cr = Number(normalizeResult(h.result)?.cr || 0);
-      return cr < 0.1;
+      const cr = Number(h.result?.cr || 0);
+      return cr < 0.1 && cr > 0;
     }).length;
     const validPct = total ? Math.round((valid / total) * 100) : 100;
 
@@ -51,12 +53,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const norm = normalizeResult(h.result);
     if (!norm || !norm.list.length) return "";
 
-    // Terjemahkan data backend ke format frontend
     const winner = adaptFish(norm.list[0], 1);
-    const cr = Number(norm.cr || 0);
-    
-    // Ambil 3 bobot tertinggi
+    const cr = Number(h.result?.cr || 0);
     const weights = h.weights || {};
+    
+    // Ambil 3 bobot tertinggi untuk ditampilkan
     const weightTags = Object.entries(weights)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3)
@@ -77,10 +78,13 @@ document.addEventListener("DOMContentLoaded", () => {
           <time>${fmtDate(h.timestamp)}</time>
         </div>
         <div class="history-actions">
-          <a href="hasil.html" title="Lihat hasil"><span class="material-symbols-outlined">visibility</span></a>
-          <a href="rekomendasi.html" title="Lihat perhitungan"><span class="material-symbols-outlined">query_stats</span></a>
-          <button class="history-delete" data-id="${h.id}" title="Hapus" type="button"
-                  style="border:0;background:#fef2f2;color:#b91c1c;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
+          <button class="btn-view" data-id="${h.id}" title="Lihat Hasil" style="border:0;background:#edf3f1;color:#003633;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
+            <span class="material-symbols-outlined" style="font-size:17px">visibility</span>
+          </button>
+          <button class="btn-calc" data-id="${h.id}" title="Lihat Perhitungan" style="border:0;background:#edf3f1;color:#003633;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
+            <span class="material-symbols-outlined" style="font-size:17px">query_stats</span>
+          </button>
+          <button class="history-delete" data-id="${h.id}" title="Hapus" style="border:0;background:#fef2f2;color:#b91c1c;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
             <span class="material-symbols-outlined" style="font-size:17px">delete</span>
           </button>
         </div>
@@ -91,28 +95,35 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- Filter & sort ---------- */
   function applyFilter() {
     const q = $search.value.trim().toLowerCase();
+    
+    // Filter berdasarkan nama ikan atau preset
     filtered = allHistory.filter(h => {
-      const winner = normalizeResult(h.result)?.list?.[0];
-      const name = (winner?.nama || winner?.name || "").toLowerCase();
+      const norm = normalizeResult(h.result);
+      if (!norm || !norm.list.length) return false;
+      
+      const winner = adaptFish(norm.list[0], 1);
+      const name = (winner.nama || "").toLowerCase();
       const preset = (h.preset || "").toLowerCase();
       return !q || name.includes(q) || preset.includes(q);
     });
 
+    // Urutkan data
     const mode = $sort.value;
-    if (mode === "oldest") filtered.sort((a, b) => a.timestamp - b.timestamp);
-    else if (mode === "highest") {
+    if (mode === "oldest") {
+      filtered.sort((a, b) => a.timestamp - b.timestamp);
+    } else if (mode === "highest") {
       filtered.sort((a, b) => {
-        const va = normalizeResult(a.result)?.list?.[0]?.vi ?? 0;
-        const vb = normalizeResult(b.result)?.list?.[0]?.vi ?? 0;
-        return vb - va;
+        const viA = normalizeResult(a.result)?.list[0]?.nilai_preferensi || 0;
+        const viB = normalizeResult(b.result)?.list[0]?.nilai_preferensi || 0;
+        return viB - viA; // Skor tertinggi ke terendah
       });
     } else {
-      filtered.sort((a, b) => b.timestamp - a.timestamp);
+      filtered.sort((a, b) => b.timestamp - a.timestamp); // Terbaru
     }
+    
     renderList();
   }
 
-  /* ---------- Render list ---------- */
   function renderList() {
     if (!filtered.length) {
       $list.innerHTML = `
@@ -123,10 +134,12 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
       return;
     }
+    
     $list.innerHTML = filtered.map(renderCard).join("");
 
     $list.querySelectorAll(".history-delete").forEach(btn => {
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation(); 
         const id = Number(btn.dataset.id);
         if (!confirm("Hapus riwayat ini?")) return;
         NF.removeHistory(id);
@@ -136,13 +149,35 @@ document.addEventListener("DOMContentLoaded", () => {
         showToast("Riwayat dihapus");
       });
     });
+
+    $list.querySelectorAll(".btn-view").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = Number(btn.dataset.id);
+        const data = allHistory.find(x => x.id === id);
+        if (data) {
+          NF.setResult(data.result);
+          NF.setWeights(data.weights);
+          window.location.href = "hasil.html";
+        }
+      });
+    });
+
+    $list.querySelectorAll(".btn-calc").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = Number(btn.dataset.id);
+        const data = allHistory.find(x => x.id === id);
+        if (data) {
+          NF.setResult(data.result);
+          NF.setWeights(data.weights);
+          window.location.href = "rekomendasi.html"; 
+        }
+      });
+    });
   }
 
-  /* ---------- Search & sort ---------- */
   $search.addEventListener("input", applyFilter);
   $sort.addEventListener("change", applyFilter);
 
-  /* ---------- Clear all ---------- */
   document.getElementById("clear-history").addEventListener("click", () => {
     if (!allHistory.length) return showToast("Riwayat sudah kosong", "warning");
     if (!confirm("Hapus semua riwayat? Tindakan ini tidak bisa dibatalkan.")) return;
@@ -154,7 +189,6 @@ document.addEventListener("DOMContentLoaded", () => {
     showToast("Semua riwayat dihapus");
   });
 
-  /* ---------- Init ---------- */
   renderSummary();
   applyFilter();
 });
