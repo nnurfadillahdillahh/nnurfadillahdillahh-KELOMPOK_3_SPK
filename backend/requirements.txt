@@ -2,3 +2,4 @@ fastapi
 uvicorn[standard]
 supabase
 python-dotenv
+supabase>=2.18.0
