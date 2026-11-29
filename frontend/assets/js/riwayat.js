@@ -8,24 +8,31 @@ document.addEventListener("DOMContentLoaded", () => {
   const $search = document.getElementById("history-search");
   const $sort = document.getElementById("history-sort");
 
-
   function renderSummary() {
     const total = allHistory.length;
 
     const counts = {};
     allHistory.forEach(h => {
       const norm = normalizeResult(h.result);
-      if (norm && norm.list.length > 0) {
+      if (norm && norm.list && norm.list.length > 0) {
         const winner = adaptFish(norm.list[0], 1);
         const name = winner.nama;
-        if (name && name !== "Ikan Tanpa Nama") {
+        
+        if (name && name !== "Ikan Tanpa Nama" && name !== "Ikan") {
           counts[name] = (counts[name] || 0) + 1;
         }
       }
     });
-    const topFish = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0] || "-";
+    
+    let topFish = "-";
+    let maxCount = 0;
+    for (const [name, count] of Object.entries(counts)) {
+      if (count > maxCount) {
+        maxCount = count;
+        topFish = name;
+      }
+    }
 
-    // Hitung persentase matriks valid (CR < 0.1)
     const valid = allHistory.filter(h => {
       const cr = Number(h.result?.cr || 0);
       return cr < 0.1 && cr > 0;
@@ -48,7 +55,6 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  /* ---------- Card renderer ---------- */
   function renderCard(h) {
     const norm = normalizeResult(h.result);
     if (!norm || !norm.list.length) return "";
@@ -57,7 +63,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const cr = Number(h.result?.cr || 0);
     const weights = h.weights || {};
     
-    // Ambil 3 bobot tertinggi untuk ditampilkan
     const weightTags = Object.entries(weights)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3)
@@ -81,9 +86,6 @@ document.addEventListener("DOMContentLoaded", () => {
           <button class="btn-view" data-id="${h.id}" title="Lihat Hasil" style="border:0;background:#edf3f1;color:#003633;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
             <span class="material-symbols-outlined" style="font-size:17px">visibility</span>
           </button>
-          <button class="btn-calc" data-id="${h.id}" title="Lihat Perhitungan" style="border:0;background:#edf3f1;color:#003633;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
-            <span class="material-symbols-outlined" style="font-size:17px">query_stats</span>
-          </button>
           <button class="history-delete" data-id="${h.id}" title="Hapus" style="border:0;background:#fef2f2;color:#b91c1c;width:32px;height:32px;border-radius:8px;cursor:pointer;display:grid;place-items:center">
             <span class="material-symbols-outlined" style="font-size:17px">delete</span>
           </button>
@@ -92,11 +94,9 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  /* ---------- Filter & sort ---------- */
   function applyFilter() {
     const q = $search.value.trim().toLowerCase();
     
-    // Filter berdasarkan nama ikan atau preset
     filtered = allHistory.filter(h => {
       const norm = normalizeResult(h.result);
       if (!norm || !norm.list.length) return false;
@@ -104,10 +104,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const winner = adaptFish(norm.list[0], 1);
       const name = (winner.nama || "").toLowerCase();
       const preset = (h.preset || "").toLowerCase();
-      return !q || name.includes(q) || preset.includes(q);
+      
+      return name.includes(q) || preset.includes(q);
     });
 
-    // Urutkan data
     const mode = $sort.value;
     if (mode === "oldest") {
       filtered.sort((a, b) => a.timestamp - b.timestamp);
@@ -115,10 +115,10 @@ document.addEventListener("DOMContentLoaded", () => {
       filtered.sort((a, b) => {
         const viA = normalizeResult(a.result)?.list[0]?.nilai_preferensi || 0;
         const viB = normalizeResult(b.result)?.list[0]?.nilai_preferensi || 0;
-        return viB - viA; // Skor tertinggi ke terendah
+        return viB - viA;
       });
     } else {
-      filtered.sort((a, b) => b.timestamp - a.timestamp); // Terbaru
+      filtered.sort((a, b) => b.timestamp - a.timestamp);
     }
     
     renderList();
@@ -129,7 +129,7 @@ document.addEventListener("DOMContentLoaded", () => {
       $list.innerHTML = `
         <div class="empty-state">
           <span class="material-symbols-outlined">inbox</span>
-          <p>Belum ada riwayat. <a href="../index.html">Mulai analisis pertama Anda</a>.</p>
+          <p>Belum ada riwayat atau ikan tidak ditemukan.</p>
         </div>
       `;
       return;
@@ -139,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     $list.querySelectorAll(".history-delete").forEach(btn => {
       btn.addEventListener("click", (e) => {
-        e.stopPropagation(); 
+        e.stopPropagation();
         const id = Number(btn.dataset.id);
         if (!confirm("Hapus riwayat ini?")) return;
         NF.removeHistory(id);
@@ -161,18 +161,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
     });
-
-    $list.querySelectorAll(".btn-calc").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const id = Number(btn.dataset.id);
-        const data = allHistory.find(x => x.id === id);
-        if (data) {
-          NF.setResult(data.result);
-          NF.setWeights(data.weights);
-          window.location.href = "rekomendasi.html"; 
-        }
-      });
-    });
   }
 
   $search.addEventListener("input", applyFilter);
@@ -180,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.getElementById("clear-history").addEventListener("click", () => {
     if (!allHistory.length) return showToast("Riwayat sudah kosong", "warning");
-    if (!confirm("Hapus semua riwayat? Tindakan ini tidak bisa dibatalkan.")) return;
+    if (!confirm("Hapus semua riwayat?")) return;
     NF.clearHistory();
     allHistory = [];
     filtered = [];
@@ -188,6 +176,7 @@ document.addEventListener("DOMContentLoaded", () => {
     renderList();
     showToast("Semua riwayat dihapus");
   });
+
 
   renderSummary();
   applyFilter();
