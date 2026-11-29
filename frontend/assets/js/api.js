@@ -1,4 +1,4 @@
-const API_BASE_URL = 'https://pemilihan-ikan.vercel.app';
+const API_BASE_URL = 'https://[nama-backend-anda].vercel.app'; 
 
 async function requestRecommendation(weights) {
   const response = await fetch(`${API_BASE_URL}/rekomendasi/`, {
