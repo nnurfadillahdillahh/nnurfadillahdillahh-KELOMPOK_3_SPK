@@ -1,0 +1,151 @@
+/* ============================================================
+   NutriFish SPK — Reusable Components
+   ============================================================ */
+
+/* ---------- Toast ---------- */
+.ntf-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(120%);
+  background: #0f172a;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .35s ease, opacity .35s;
+  max-width: 90vw;
+}
+.ntf-toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+.ntf-toast .material-symbols-outlined {
+  font-size: 18px;
+  color: #22c55e;
+}
+.ntf-toast[data-type="error"] .material-symbols-outlined { color: #ef4444; }
+.ntf-toast[data-type="warning"] .material-symbols-outlined { color: #f59e0b; }
+
+/* ---------- SVG Fish ---------- */
+.fish-svg {
+  display: block;
+  animation: floatFish 6s ease-in-out infinite;
+}
+@keyframes floatFish {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-8px) rotate(2deg); }
+}
+
+/* ---------- Weight chips ---------- */
+.weight-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+.weight-chips span {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1e40af;
+}
+.weight-chips span::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  margin-right: 6px;
+  opacity: .7;
+}
+
+/* ---------- CR Warning ---------- */
+.cr-warning {
+  margin: 12px 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---------- Empty state ---------- */
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  color: #64748b;
+}
+.empty-state .material-symbols-outlined {
+  font-size: 42px;
+  color: #cbd5e1;
+  display: block;
+  margin-bottom: 8px;
+}
+.empty-state a {
+  color: #006a61;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- Sync banner (hide lama) ---------- */
+.sync-banner { display: none !important; }
+/* Sembunyikan peringatan CR secara paksa */
+#cr-warning { display: none !important; }
+
+/* ==========================================
+   PERBAIKAN TOTAL UKURAN GAMBAR (ANTI GEPENG)
+   ========================================== */
+
+/* Memaksa semua wadah gambar punya ukuran yang sama */
+.fish-image, .big-fish, .fish-art, .history-fish {
+  height: 160px !important; /* Kunci tingginya agar seragam */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #f7faf8 !important; /* Latar belakang putih kehijauan */
+  overflow: hidden !important;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Mengatur gambar agar proporsional (tidak gepeng & tidak kepotong) */
+.fish-image img, .big-fish img, .fish-art img, .history-fish img {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important; 
+  
+  /* Trik untuk menghilangkan latar belakang putih pada foto secara otomatis */
+  mix-blend-mode: multiply; 
+}
+
+/* Khusus gambar utama (juara 1) dibuat lebih tinggi */
+.big-fish {
+  height: 240px !important;
+}
+
+/* Khusus gambar di halaman detail */
+.fish-art {
+  height: 250px !important;
+}

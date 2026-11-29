@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#144f4b","on-surface-variant":"#404847","secondary":"#006a61","surface-container-low":"#f1f4f2","background":"#f7faf8","surface-variant":"#e0e3e1","surface-bright":"#f7faf8","on-secondary-fixed":"#00201d","primary-fixed-dim":"#9ad1cb","on-secondary-fixed-variant":"#005049","surface-container-high":"#e6e9e7","on-primary-fixed":"#00201e","surface-container-highest":"#e0e3e1","surface":"#f7faf8","on-tertiary-fixed-variant":"#653e00","secondary-fixed-dim":"#6bd8cb","inverse-surface":"#2d3130","on-tertiary-fixed":"#2a1700","surface-dim":"#d7dbd9","tertiary-fixed-dim":"#ffb95f","inverse-primary":"#9ad1cb","primary-container":"#134e4a","on-error":"#ffffff","primary":"#003633","tertiary-container":"#643d00","surface-container":"#ebefed","surface-container-lowest":"#ffffff","on-secondary-container":"#006f66","secondary-container":"#86f2e4","on-secondary":"#ffffff","tertiary-fixed":"#ffddb8","inverse-on-surface":"#eef1ef","on-tertiary-container":"#f8a110","on-surface":"#181c1b","on-error-container":"#93000a","tertiary":"#452900","outline":"#707977","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#181c1b","secondary-fixed":"#89f5e7","error-container":"#ffdad6","surface-tint":"#316763","primary-fixed":"#b5ede7","on-primary-container":"#87beb8","error":"#ba1a1a","outline-variant":"#bfc8c6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-md":"1rem","margin-tablet":"1.5rem","space-xl":"2rem","space-xs":"0.25rem","space-lg":"1.5rem","space-2xl":"3rem","gutter-desktop":"1.5rem","margin-desktop":"2.5rem","margin":"1rem","gutter":"1.25rem"},"fontFamily":{"title-md":["Plus Jakarta Sans"],"label-md":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"label-lg":["Inter"],"headline-sm":["Plus Jakarta Sans"],"display-score":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"display-score":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-xl-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-primary z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="flex flex-col"><div class="h-20 flex items-center gap-3 px-6 bg-primary-container/40"><img alt="NutriFish Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC4Aid3Jl-yShk9kjoXWPQUwAJJDhFItfmdP4O0PL7vfGaFlS05gAKCrgnI0IfBZoGhbNgpWoxMuvnSz3QcMiiQck4EhsVdIvBMTvDbIoHl9YxaUkMhhgN9NzeGQl-m80ZUlrFRr5fJRA8XNe-VQVzHACmi_TBaZ96ZRm_nGob56pb7fA3bUNMzdhMwbNtU2KrUnmKSbYT8nPXho_Eudsrxb9L4bAkFtnAklNhKYKteDQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight truncate font-bold">NutriFish SPK</span><span class="font-label-sm text-label-sm text-on-primary-container truncate">Metode AHP &amp; TOPSIS</span></div></div><div class="px-4 py-6"><p class="px-3 mb-3 font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container/80">Menu Analisis</p><nav class="space-y-1.5" data-active-classes="bg-surface-container-lowest text-primary font-bold shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl"><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="beranda" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Beranda</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="hasil-rekomendasi" href="#"><span class="material-symbols-outlined text-[20px]">award_star</span><span>Hasil Rekomendasi</span></a><a aria-current="page" class="flex items-center gap-3.5 px-3.5 py-2.5 transition-all bg-surface-container-lowest text-primary font-bold shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl" data-path="detail-ikan-dan-nutrisi" href="#"><span class="material-symbols-outlined text-[20px]">set_meal</span><span>Detail Ikan &amp; Nutrisi</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="transparansi-perhitungan" href="#"><span class="material-symbols-outlined text-[20px]">calculate</span><span>Transparansi Perhitungan</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="riwayat" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span>Riwayat</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="tentang-sistem" href="#"><span class="material-symbols-outlined text-[20px]">info</span><span>Tentang Sistem</span></a></nav></div></div><div class="p-4 mx-4 mb-5 rounded-xl bg-primary-container/60"><div class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary-fixed text-[22px]">verified</span><div><p class="font-label-md text-label-md text-on-primary">AHP-TOPSIS Engine</p><p class="font-body-sm text-body-sm text-on-primary-container">Konsistensi matriks valid (CR &lt; 0.1)</p></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,54,51,0.04)]"><div class="w-full h-full px-8 flex items-center justify-between"><div class="flex items-center gap-4 min-w-0"><img alt="NutriFish Logo" class="h-8 w-auto object-contain hidden sm:block" src="https://lh3.googleusercontent.com/aida/ALJJyrC4Aid3Jl-yShk9kjoXWPQUwAJJDhFItfmdP4O0PL7vfGaFlS05gAKCrgnI0IfBZoGhbNgpWoxMuvnSz3QcMiiQck4EhsVdIvBMTvDbIoHl9YxaUkMhhgN9NzeGQl-m80ZUlrFRr5fJRA8XNe-VQVzHACmi_TBaZ96ZRm_nGob56pb7fA3bUNMzdhMwbNtU2KrUnmKSbYT8nPXho_Eudsrxb9L4bAkFtnAklNhKYKteDQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight truncate">NutriFish SPK</span><p class="font-body-sm text-body-sm text-on-surface-variant truncate">Berdasarkan Kandungan Gizi dengan Metode AHP dan TOPSIS</p></div></div><div class="flex items-center gap-4"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Algoritma Multi-Kriteria Aktif</span></div><div class="flex items-center gap-3 pl-2"><div class="text-right hidden sm:block"><p class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Panel Penilai Gizi</p><p class="font-label-sm text-label-sm text-on-surface-variant">Sesi Aktif</p></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6juHawjsCbxv45McjefO4hXaUecMefD9m-7LAfx71OBo3yUirwh0i5C8eGeKnEvwyEhkcgm7-2DyOT3ZbxB9wThjrh4QPcy2tBGWTjEA3Shk76sfKaJ0b2YoDRPliJLY9chb6zFrttz0UHCqd3ikXnirboqf-57tBJZ8YbxIlNnaSFiPsLCYBNCv6jZhbqz2-4TdRUH1v4cSPMC9hSZTunb0LknGY3czVoIgMkIpz"/></div></div></div></header><main class="relative pt-20 w-full flex-1 bg-background"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-6 py-8 flex flex-col gap-8">
+<!-- Top Action & Breadcrumb Bar -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<nav class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Beranda</span>
+</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">Hasil Rekomendasi</a>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-bold">Detail Ikan Tuna</span>
+</nav>
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-lg text-label-lg transition-all shadow-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Kembali ke Hasil Rekomendasi</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg transition-all shadow-md" href="#">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Ubah Bobot Kriteria</span>
+</a>
+</div>
+</div>
+<!-- Hero Showcase Card: Rank #1 Winner -->
+<div class="relative overflow-hidden rounded-3xl bg-surface-container-lowest p-8 lg:p-10 shadow-xl border-2 border-secondary/20">
+<!-- Ambient decorative gradient wash -->
+<div class="absolute -right-20 -top-20 w-96 h-96 rounded-full bg-secondary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 -bottom-24 w-80 h-80 rounded-full bg-primary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Text & Spec Breakdown -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold tracking-wide shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+              PERINGKAT #1 DARI 10 ALTERNATIF
+            </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Metode TOPSIS Optimal
+            </span>
+</div>
+<div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight">
+              Ikan Tuna
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+              Yellowfin Tuna (Thunnus albacares)
+            </p>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed max-w-2xl">
+            Ikan tuna dinobatkan sebagai pilihan nomor satu berdasarkan optimasi multi-kriteria gizi harian. Memiliki konsentrasi protein asam amino murni tertinggi serta kaya akan asam lemak omega-3 rantai panjang yang sangat krusial bagi regenerasi sel dan perlindungan kardiovaskular.
+          </p>
+<!-- Badges & Status summary -->
+<div class="pt-2 flex flex-wrap gap-3">
+<div class="flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-surface-container-low text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md font-medium">Sangat Direkomendasikan: Tinggi Protein &amp; Rendah Kolesterol Jahat</span>
+</div>
+</div>
+</div>
+<!-- Metric Highlight & Fish Hero Rendering -->
+<div class="lg:col-span-5 flex flex-col items-center justify-center gap-6">
+<div class="relative w-full max-w-md aspect-[16/10] flex items-center justify-center rounded-2xl bg-gradient-to-b from-surface-container-low/50 to-surface-container-high/40 p-4 shadow-inner">
+<img class="w-full h-full object-contain filter drop-shadow-md hover:scale-105 transition-transform duration-500" data-alt="Realistic scientific botanical illustration of a sleek adult Yellowfin Tuna fish swimming gracefully against a pristine clean white background with soft teal water splashes and crisp aquatic reflections, modern marine biology artwork, high-detail macro" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI85F-6XvJwN01GaiqMcFWomEQcXBRHQ8d7J_vNj74TP6RBKTYZxFKwEf5j1Nhvx7Gf74OUzExFqYTTCDijvWAX9TEsB2aNzo6Anr7oIS1TmUNiHqkBJS4kwfnYU4IfSr3yBYlhWTCYrieTb4_B4ygET8l3om2XlEoYXigfEgiNfcHu2FRorzwX9VRLhIXQ_z8BV3u86pTdPH7DGSUnjEEUn6EizEwQjwvba1Ttfg-"/>
+<div class="absolute top-3 right-3 flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">water</span>
+<span>Ikan Laut Pelagis</span>
+</div>
+</div>
+<!-- TOPSIS Score Bar -->
+<div class="w-full max-w-md p-4 rounded-2xl bg-primary text-on-primary flex items-center justify-between shadow-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Nilai Preferensi TOPSIS (Vᵢ)</span>
+<span class="font-display-score text-display-score font-extrabold tracking-tight text-secondary-fixed">0.8920</span>
+</div>
+<div class="text-right">
+<span class="inline-block px-2.5 py-1 rounded-lg bg-primary-container font-label-sm text-label-sm text-on-primary font-semibold">Skor Tertinggi</span>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-0.5">Relatif Terhadap Solusi Ideal</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Nutrition Composition Bento Grid -->
+<div class="flex flex-col gap-5">
+<div class="flex flex-wrap items-end justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Kandungan Makro &amp; Mikro</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">Komposisi Gizi Terperinci</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kadar nutrisi dihitung standar per 100 gram daging segar yang dapat dimakan (BDD 100%)</p>
+</div>
+<div class="text-right font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-3 py-1.5 rounded-lg">
+          Sumber Data: Tabel Komposisi Pangan Indonesia (TKPI)
+        </div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+<!-- Protein Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-amber-700">
+<span class="material-symbols-outlined text-[22px]">fitness_center</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm font-semibold">56% AKG</span>
+</div>
+<div class="mt-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Protein Murni</p>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">28.2</span>
+<span class="font-label-md text-label-md text-on-surface-variant">gram</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-amber-600 h-1.5 rounded-full" style="width: 88%"></div>
+</div>
+</div>
+<!-- Air (Moisture) Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-sky-100 flex items-center justify-center text-sky-700">
+<span class="material-symbols-outlined text-[22px]">water_drop</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Hidrasi Sel</span>
+</div>
+<div class="mt-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Kadar Air</p>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">68.0</span>
+<span class="font-label-md text-label-md text-on-surface-variant">gram</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-sky-600 h-1.5 rounded-full" style="width: 68%"></div>
+</div>
+</div>
+<!-- Kalori / Energi Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-rose-100 flex items-center justify-center text-rose-700">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Energi Ringan</span>
+</div>
+<div class="mt-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Energi Total</p>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">132</span>
+<span class="font-label-md text-label-md text-on-surface-variant">kkal</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-rose-500 h-1.5 rounded-full" style="width: 45%"></div>
+</div>
+</div>
+<!-- Lemak Sehat Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center text-emerald-800">
+<span class="material-symbols-outlined text-[22px]">oil_barrel</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold">Omega-3</span>
+</div>
+<div class="mt-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Lemak Total</p>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">1.3</span>
+<span class="font-label-md text-label-md text-on-surface-variant">gram</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-emerald-600 h-1.5 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<!-- Besi (Fe) Card -->
+<div class="rounded-2xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-purple-100 flex items-center justify-center text-purple-800">
+<span class="material-symbols-outlined text-[22px]">bloodtype</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-purple-50 text-purple-800 font-label-sm text-label-sm font-semibold">Hemoglobin</span>
+</div>
+<div class="mt-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Zat Besi (Fe)</p>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">1.7</span>
+<span class="font-label-md text-label-md text-on-surface-variant">mg</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-purple-600 h-1.5 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+</div>
+<!-- Additional Micronutrients Bar -->
+<div class="rounded-2xl bg-surface-container-low p-5 flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">science</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Mikronutrien Esensial Tambahan</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Performa metabolisme &amp; pencegah defisiensi mineral</p>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kalsium (Ca)</span>
+<span class="font-title-md text-title-md font-bold text-primary">15 mg</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fosfor (P)</span>
+<span class="font-title-md text-title-md font-bold text-primary">278 mg</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Selenium (Se)</span>
+<span class="font-title-md text-title-md font-bold text-primary">90.6 mcg</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vitamin D</span>
+<span class="font-title-md text-title-md font-bold text-primary">82 IU</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SPK Rationalization & Algorithmic Explainability -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Explanation Card -->
+<div class="lg:col-span-7 flex flex-col gap-6 rounded-3xl bg-surface-container-lowest p-7 lg:p-8 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[22px]">analytics</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Rasionalisasi Algoritma</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Mengapa Ikan Ini Peringkat Pertama?</h3>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Berdasarkan konfigurasi bobot Anda yang menitikberatkan pada <strong class="text-primary font-bold">Protein (25%)</strong> dan <strong class="text-primary font-bold">Lemak Sehat (25%)</strong>, sistem menghitung matriks normalisasi terbobot (V) dan menemukan bahwa Tuna berada paling dekat dengan Solusi Ideal Positif ($A^+$) dan paling jauh dari Solusi Ideal Negatif ($A^-$).
+        </p>
+<!-- Distance Metrics Comparison -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-md text-label-md font-semibold">Jarak ke Solusi Ideal Positif (D⁺)</span>
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+</div>
+<span class="font-display-score text-display-score font-bold text-primary">0.0214</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Semakin kecil jarak, semakin sempurna memenuhi kriteria unggul.</span>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between text-on-tertiary-container">
+<span class="font-label-md text-label-md font-semibold">Jarak ke Solusi Ideal Negatif (D⁻)</span>
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<span class="font-display-score text-display-score font-bold text-primary">0.1728</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Semakin besar jarak, semakin jauh dari alternatif terburuk.</span>
+</div>
+</div>
+<!-- Formula Callout -->
+<div class="p-4 rounded-xl bg-surface-container flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">functions</span>
+<div class="flex flex-col gap-1">
+<p class="font-label-md text-label-md text-primary font-semibold">Rumus Preferensi Relatif (Vᵢ):</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              $V_i = \frac{D^-_i}{D^+_i + D^-_i} = \frac{0.1728}{0.0214 + 0.1728} = \mathbf{0.8920}$ (Rank 1 Tertinggi)
+            </p>
+</div>
+</div>
+</div>
+<!-- Radar / Comparison Visualization -->
+<div class="lg:col-span-5 rounded-3xl bg-surface-container-lowest p-7 lg:p-8 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Profil Multi-Dimensi Gizi</h3>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Tuna vs Rata-Rata</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            Visualisasi normalisasi 5 dimensi kriteria memperlihatkan keunggulan dominan Tuna di atas rata-rata 10 spesies ikan konsumsi.
+          </p>
+</div>
+<!-- Inline SVG Radar Spider Chart -->
+<div class="relative w-full aspect-square max-w-[320px] mx-auto flex items-center justify-center my-2">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 300 300">
+<!-- Background Polygons (Concentric Webs) -->
+<polygon fill="none" points="150,30 264,113 220,247 80,247 36,113" stroke="#d7dbd9" stroke-dasharray="3,3" stroke-width="1"></polygon>
+<polygon fill="none" points="150,65 231,124 200,220 100,220 69,124" stroke="#d7dbd9" stroke-dasharray="3,3" stroke-width="1"></polygon>
+<polygon fill="none" points="150,100 198,135 180,192 120,192 102,135" stroke="#e0e3e1" stroke-width="1"></polygon>
+<!-- Axis lines -->
+<line stroke="#bfc8c6" stroke-width="1" x1="150" x2="150" y1="150" y2="30"></line>
+<line stroke="#bfc8c6" stroke-width="1" x1="150" x2="264" y1="150" y2="113"></line>
+<line stroke="#bfc8c6" stroke-width="1" x1="150" x2="220" y1="150" y2="247"></line>
+<line stroke="#bfc8c6" stroke-width="1" x1="150" x2="80" y1="150" y2="247"></line>
+<line stroke="#bfc8c6" stroke-width="1" x1="150" x2="36" y1="150" y2="113"></line>
+<!-- Polygon: Average Fish (Grey/Dotted) -->
+<polygon fill="#404847" fill-opacity="0.1" points="150,85 210,130 185,210 115,200 75,130" stroke="#707977" stroke-dasharray="4,4" stroke-width="2"></polygon>
+<!-- Polygon: Ikan Tuna (Emerald Highlight) -->
+<polygon fill="#006a61" fill-opacity="0.3" points="150,38 250,120 170,225 125,235 50,120" stroke="#006a61" stroke-width="3"></polygon>
+<!-- Data point dots for Tuna -->
+<circle cx="150" cy="38" fill="#003633" r="4.5"></circle>
+<circle cx="250" cy="120" fill="#003633" r="4.5"></circle>
+<circle cx="170" cy="225" fill="#003633" r="4.5"></circle>
+<circle cx="125" cy="235" fill="#003633" r="4.5"></circle>
+<circle cx="50" cy="120" fill="#003633" r="4.5"></circle>
+<!-- Axis Labels -->
+<text class="font-label-sm text-[11px] fill-[#003633] font-bold" text-anchor="middle" x="150" y="20">Protein (96%)</text>
+<text class="font-label-sm text-[11px] fill-[#404847] font-semibold" text-anchor="start" x="275" y="115">Energi (65%)</text>
+<text class="font-label-sm text-[11px] fill-[#404847] font-semibold" text-anchor="middle" x="230" y="265">Lemak (40%)</text>
+<text class="font-label-sm text-[11px] fill-[#404847] font-semibold" text-anchor="middle" x="70" y="265">Besi (Fe) (75%)</text>
+<text class="font-label-sm text-[11px] fill-[#404847] font-semibold" text-anchor="end" x="20" y="115">Air (70%)</text>
+</svg>
+</div>
+<!-- Legend -->
+<div class="flex items-center justify-center gap-6 pt-4 border-t border-surface-container">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-primary font-bold">Ikan Tuna</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-1.5 rounded-full bg-outline"></span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Rata-rata 10 Ikan</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Culinary Guide, Cooking Suggestions & Alternatives -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Preparation & Health Tips -->
+<div class="lg:col-span-8 rounded-3xl bg-surface-container-lowest p-7 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">skillet</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Panduan Konsumsi &amp; Pengolahan Sehat</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Menjaga keutuhan asam amino dan omega-3 agar tidak teroksidasi saat dimasak</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Method 1 -->
+<div class="rounded-2xl bg-surface-container-low p-4 flex flex-col gap-2 hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2 text-secondary font-label-lg text-label-lg font-bold">
+<span class="material-symbols-outlined text-[20px]">outdoor_grill</span>
+<span>Panggang Medium (Sear)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Memasak daging tuna sebentar (1-2 menit per sisi) dengan minyak zaitun menjaga tekstur lembut serta mempertahankan kandungan asam lemak esensial EPA &amp; DHA.
+            </p>
+</div>
+<!-- Method 2 -->
+<div class="rounded-2xl bg-surface-container-low p-4 flex flex-col gap-2 hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2 text-secondary font-label-lg text-label-lg font-bold">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+<span>Sup Kuah Bening</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Teknik merebus perlahan (poaching) bersama rempah jahe, kunyit, dan serai memaksimalkan penyerapan kaldu kolagen dan mineral besi tanpa lemak jenuh tambahan.
+            </p>
+</div>
+<!-- Method 3 -->
+<div class="rounded-2xl bg-surface-container-low p-4 flex flex-col gap-2 hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2 text-secondary font-label-lg text-label-lg font-bold">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>Anjuran Frekuensi</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Disarankan dikonsumsi <strong class="text-on-surface">2-3 kali per minggu</strong> (porsi 150-200g) untuk atlet, pemulihan pasca operasi, atau program diet defisit kalori tinggi protein.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-amber-50/70 border border-amber-200/50">
+<span class="material-symbols-outlined text-amber-700 text-[20px]">info</span>
+<p class="font-body-sm text-body-sm text-amber-900">
+<strong>Catatan untuk Ibu Hamil:</strong> Karena sifat ikan predator samudera besar, variasikan konsumsi tuna dengan ikan pelagis kecil seperti Ikan Kembung untuk meminimalisasi paparan akumulasi merkuri.
+          </p>
+</div>
+</div>
+<!-- Nearest High-Ranking Alternatives -->
+<div class="lg:col-span-4 rounded-3xl bg-surface-container-lowest p-7 lg:p-8 shadow-sm flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-1">Alternatif Terdekat</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Pilihan jika Tuna tidak tersedia di pasar lokal</p>
+<div class="space-y-3">
+<!-- Alternative 1 -->
+<a class="group p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-all flex items-center justify-between" href="#">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-slate-300 text-slate-800 font-label-sm text-label-sm font-bold flex items-center justify-center">2</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors">Ikan Bandeng</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Protein 20.0g | V = 0.845</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-1 transition-all text-[20px]">chevron_right</span>
+</a>
+<!-- Alternative 2 -->
+<a class="group p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-all flex items-center justify-between" href="#">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-amber-200 text-amber-900 font-label-sm text-label-sm font-bold flex items-center justify-center">3</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors">Ikan Kembung</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Omega-3 Tinggi | V = 0.801</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-1 transition-all text-[20px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Download & Print Actions -->
+<div class="pt-6 border-t border-surface-container mt-6 flex items-center gap-2">
+<button class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md font-semibold transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Cetak Lembar Gizi</span>
+</button>
+<button class="flex items-center justify-center p-2.5 rounded-xl bg-surface-container hover:bg-surface-variant text-primary transition-all" title="Bagikan Laporan" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Rekomendasi — NutriFish SPK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <a class="brand" href="../index.html"><div class="brand-mark"><span class="material-symbols-outlined">set_meal</span></div><div><strong>NutriFish SPK</strong><small>Metode AHP &amp; TOPSIS</small></div></a>
+      <p class="menu-label">Menu Analisis</p>
+      <nav class="nav-menu">
+        <a class="nav-item" href="../index.html"><span class="material-symbols-outlined">tune</span><span>Beranda</span></a>
+        <a class="nav-item" href="hasil.html"><span class="material-symbols-outlined">adjust</span><span>Hasil Rekomendasi</span></a>
+        <a class="nav-item" href="data_ikan.html"><span class="material-symbols-outlined">dataset</span><span>Detail Ikan &amp; Nutrisi</span></a>
+        <!-- Menu Transparansi Dihapus -->
+        <a class="nav-item active" href="riwayat.html"><span class="material-symbols-outlined">history</span><span>Riwayat</span></a>
+      </nav>
+    </div>
+    <div class="sidebar-footer">
+      <div class="engine-icon"><span class="material-symbols-outlined">hub</span></div>
+      <div><strong>AHP-TOPSIS Engine</strong><small>Keputusan ilmiah valid</small></div>
+    </div>
+  </aside>
+
+  <main class="main-shell">
+    <header class="topbar">
+      <button class="menu-toggle" type="button"><span class="material-symbols-outlined">menu</span></button>
+      <div><strong>NutriFish SPK</strong><span>Arsip hasil rekomendasi</span></div>
+      <div class="top-actions">
+        <span class="algorithm-status"><i></i>Algoritma Aktif</span>
+        <div class="avatar">PA</div>
+      </div>
+    </header>
+
+    <div class="content history-page">
+      <section class="history-header">
+        <div>
+          <span class="history-eyebrow"><span class="material-symbols-outlined">history</span>Arsip Keputusan</span>
+          <h1>Riwayat Rekomendasi</h1>
+          <p>Lihat kembali perhitungan dan preferensi bobot dari sesi pemilihan sebelumnya.</p>
+        </div>
+        <button class="btn-primary" type="button" onclick="location.href='../index.html'">
+          <span class="material-symbols-outlined">add</span>Hitung Rekomendasi Baru
+        </button>
+      </section>
+
+      <section class="history-summary" id="history-summary"></section>
+
+      <section class="history-toolbar">
+        <div class="search-box">
+          <span class="material-symbols-outlined">search</span>
+          <input type="search" id="history-search" placeholder="Cari nama ikan atau preset...">
+        </div>
+        <select id="history-sort" aria-label="Urutkan riwayat">
+          <option value="newest">Terbaru</option>
+          <option value="oldest">Terlama</option>
+          <option value="highest">Skor tertinggi</option>
+        </select>
+      </section>
+
+      <section class="history-list" id="history-list"></section>
+
+      <div style="margin-top: 20px; text-align: right;">
+        <button class="btn-secondary" id="clear-history" type="button">
+          <span class="material-symbols-outlined">delete_sweep</span>Hapus Semua Riwayat
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/riwayat.js"></script>
+</body>
+</html>

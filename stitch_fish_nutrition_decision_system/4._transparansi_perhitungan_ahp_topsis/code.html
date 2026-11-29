@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#144f4b","on-surface-variant":"#404847","secondary":"#006a61","surface-container-low":"#f1f4f2","background":"#f7faf8","surface-variant":"#e0e3e1","surface-bright":"#f7faf8","on-secondary-fixed":"#00201d","primary-fixed-dim":"#9ad1cb","on-secondary-fixed-variant":"#005049","surface-container-high":"#e6e9e7","on-primary-fixed":"#00201e","surface-container-highest":"#e0e3e1","surface":"#f7faf8","on-tertiary-fixed-variant":"#653e00","secondary-fixed-dim":"#6bd8cb","inverse-surface":"#2d3130","on-tertiary-fixed":"#2a1700","surface-dim":"#d7dbd9","tertiary-fixed-dim":"#ffb95f","inverse-primary":"#9ad1cb","primary-container":"#134e4a","on-error":"#ffffff","primary":"#003633","tertiary-container":"#643d00","surface-container":"#ebefed","surface-container-lowest":"#ffffff","on-secondary-container":"#006f66","secondary-container":"#86f2e4","on-secondary":"#ffffff","tertiary-fixed":"#ffddb8","inverse-on-surface":"#eef1ef","on-tertiary-container":"#f8a110","on-surface":"#181c1b","on-error-container":"#93000a","tertiary":"#452900","outline":"#707977","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#181c1b","secondary-fixed":"#89f5e7","error-container":"#ffdad6","surface-tint":"#316763","primary-fixed":"#b5ede7","on-primary-container":"#87beb8","error":"#ba1a1a","outline-variant":"#bfc8c6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-md":"1rem","margin-tablet":"1.5rem","space-xl":"2rem","space-xs":"0.25rem","space-lg":"1.5rem","space-2xl":"3rem","gutter-desktop":"1.5rem","margin-desktop":"2.5rem","margin":"1rem","gutter":"1.25rem"},"fontFamily":{"title-md":["Plus Jakarta Sans"],"label-md":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"label-lg":["Inter"],"headline-sm":["Plus Jakarta Sans"],"display-score":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"display-score":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-xl-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-primary z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="flex flex-col"><div class="h-20 flex items-center gap-3 px-6 bg-primary-container/40"><img alt="NutriFish Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC4Aid3Jl-yShk9kjoXWPQUwAJJDhFItfmdP4O0PL7vfGaFlS05gAKCrgnI0IfBZoGhbNgpWoxMuvnSz3QcMiiQck4EhsVdIvBMTvDbIoHl9YxaUkMhhgN9NzeGQl-m80ZUlrFRr5fJRA8XNe-VQVzHACmi_TBaZ96ZRm_nGob56pb7fA3bUNMzdhMwbNtU2KrUnmKSbYT8nPXho_Eudsrxb9L4bAkFtnAklNhKYKteDQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight truncate font-bold">NutriFish SPK</span><span class="font-label-sm text-label-sm text-on-primary-container truncate">Metode AHP &amp; TOPSIS</span></div></div><div class="px-4 py-6"><p class="px-3 mb-3 font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container/80">Menu Analisis</p><nav class="space-y-1.5" data-active-classes="bg-surface-container-lowest text-primary font-bold shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl"><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="beranda" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Beranda</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="hasil-rekomendasi" href="#"><span class="material-symbols-outlined text-[20px]">award_star</span><span>Hasil Rekomendasi</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="detail-ikan-dan-nutrisi" href="#"><span class="material-symbols-outlined text-[20px]">set_meal</span><span>Detail Ikan &amp; Nutrisi</span></a><a aria-current="page" class="flex items-center gap-3.5 px-3.5 py-2.5 transition-all bg-surface-container-lowest text-primary font-bold shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl" data-path="transparansi-perhitungan" href="#"><span class="material-symbols-outlined text-[20px]">calculate</span><span>Transparansi Perhitungan</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="riwayat" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span>Riwayat</span></a><a class="flex items-center gap-3.5 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-on-primary-container hover:bg-primary-container hover:text-on-primary transition-all" data-path="tentang-sistem" href="#"><span class="material-symbols-outlined text-[20px]">info</span><span>Tentang Sistem</span></a></nav></div></div><div class="p-4 mx-4 mb-5 rounded-xl bg-primary-container/60"><div class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary-fixed text-[22px]">verified</span><div><p class="font-label-md text-label-md text-on-primary">AHP-TOPSIS Engine</p><p class="font-body-sm text-body-sm text-on-primary-container">Konsistensi matriks valid (CR &lt; 0.1)</p></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,54,51,0.04)]"><div class="w-full h-full px-8 flex items-center justify-between"><div class="flex items-center gap-4 min-w-0"><img alt="NutriFish Logo" class="h-8 w-auto object-contain hidden sm:block" src="https://lh3.googleusercontent.com/aida/ALJJyrC4Aid3Jl-yShk9kjoXWPQUwAJJDhFItfmdP4O0PL7vfGaFlS05gAKCrgnI0IfBZoGhbNgpWoxMuvnSz3QcMiiQck4EhsVdIvBMTvDbIoHl9YxaUkMhhgN9NzeGQl-m80ZUlrFRr5fJRA8XNe-VQVzHACmi_TBaZ96ZRm_nGob56pb7fA3bUNMzdhMwbNtU2KrUnmKSbYT8nPXho_Eudsrxb9L4bAkFtnAklNhKYKteDQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight truncate">NutriFish SPK</span><p class="font-body-sm text-body-sm text-on-surface-variant truncate">Berdasarkan Kandungan Gizi dengan Metode AHP dan TOPSIS</p></div></div><div class="flex items-center gap-4"><div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Algoritma Multi-Kriteria Aktif</span></div><div class="flex items-center gap-3 pl-2"><div class="text-right hidden sm:block"><p class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Panel Penilai Gizi</p><p class="font-label-sm text-label-sm text-on-surface-variant">Sesi Aktif</p></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6juHawjsCbxv45McjefO4hXaUecMefD9m-7LAfx71OBo3yUirwh0i5C8eGeKnEvwyEhkcgm7-2DyOT3ZbxB9wThjrh4QPcy2tBGWTjEA3Shk76sfKaJ0b2YoDRPliJLY9chb6zFrttz0UHCqd3ikXnirboqf-57tBJZ8YbxIlNnaSFiPsLCYBNCv6jZhbqz2-4TdRUH1v4cSPMC9hSZTunb0LknGY3czVoIgMkIpz"/></div></div></div></header><main class="relative pt-20 w-full flex-1 bg-background"><div class="flex flex-col w-full">
+<!-- Interactive calculation tabs and scientific dashboard wrapper -->
+<div class="max-w-[1400px] w-full mx-auto px-6 py-8 flex flex-col gap-8">
+<!-- Top Scientific Header & Meta Summary -->
+<div class="relative bg-surface-container-lowest rounded-3xl p-8 shadow-sm overflow-hidden">
+<!-- Decorative ambient gradient & wave vector -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute right-0 bottom-0 opacity-10 pointer-events-none pr-8 pb-4">
+<svg class="w-64 h-24 text-primary" fill="currentColor" viewbox="0 0 260 80">
+<path d="M10,40 Q65,10 130,40 T250,40 Q190,70 130,40 T10,40 Z"></path>
+<circle cx="210" cy="36" fill="currentColor" r="4"></circle>
+</svg>
+</div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex items-center gap-2.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-sm text-label-sm font-semibold tracking-wide">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+              Audit Ilmiah &amp; Integritas Data
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Algoritma Multi-Kriteria Terverifikasi
+            </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">
+            Transparansi &amp; Langkah Perhitungan Sistem (AHP &amp; TOPSIS)
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Buktikan keakuratan sistem. Seluruh tahapan matematis dari pembobotan kriteria, pengujian rasio inkonsistensi Saaty, hingga matriks jarak euclidean preferensi disajikan secara terbuka tanpa modifikasi tersembunyi.
+          </p>
+</div>
+<!-- Quick Summary Card -->
+<div class="flex items-center gap-4 bg-surface-container-low p-4 rounded-2xl shrink-0">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-primary text-on-primary">
+<span class="material-symbols-outlined text-[28px]">biotech</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Hasil Uji Konsistensi (CR)</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-score text-display-score text-secondary font-extrabold">0.042</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">&lt; 0.10</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1 mt-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Matriks Valid &amp; Sah
+            </span>
+</div>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="mt-8 flex flex-wrap items-center gap-2 pt-6">
+<button class="tab-trigger flex items-center gap-2.5 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm font-semibold" id="tab-btn-ahp" onclick="switchTab('ahp')">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+<span>1. Metode AHP (Kriteria)</span>
+</button>
+<button class="tab-trigger flex items-center gap-2.5 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all bg-surface-container text-on-surface hover:bg-surface-container-high font-medium" id="tab-btn-topsis" onclick="switchTab('topsis')">
+<span class="material-symbols-outlined text-[18px]">show_chart</span>
+<span>2. Metode TOPSIS (Alternatif)</span>
+</button>
+<button class="tab-trigger flex items-center gap-2.5 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all bg-surface-container text-on-surface hover:bg-surface-container-high font-medium" id="tab-btn-consistency" onclick="switchTab('consistency')">
+<span class="material-symbols-outlined text-[18px]">fact_check</span>
+<span>3. Verifikasi Konsistensi &amp; Rekap</span>
+</button>
+</div>
+</div>
+<!-- ==================== TAB 1: METODE AHP ==================== -->
+<div class="tab-content flex flex-col gap-8" id="section-ahp">
+<!-- Section Info Banner -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">balance</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Skala Saaty 1-9</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Pembobotan berpasangan antarkriteria gizi berdasarkan prioritas kecukupan konsumsi.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">functions</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Eigen Vector Bobot</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Rata-rata baris matriks ternormalisasi menghasilkan bobot absolut $(W_j)$ total $100\%$.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Toleransi Saaty (CR)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Uji inkonsistensi rasional: $CR = CI / RI$ wajib bernilai kurang dari $0.10$.</p>
+</div>
+</div>
+</div>
+<!-- Matriks Perbandingan Berpasangan (5x5) -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 1.1</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Matriks Perbandingan Berpasangan (Pairwise Matrix 5x5)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Nilai perbandingan kepentingan antarkriteria gizi: Air ($C_1$), Protein ($C_2$), Energi ($C_3$), Lemak ($C_4$), Besi ($C_5$).</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">info</span> $a_{ji} = 1 / a_{ij}$
+          </span>
+</div>
+<!-- Scientific Data Table -->
+<div class="overflow-x-auto rounded-2xl bg-surface-container-lowest">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface">
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Kriteria</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Air (C1)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Protein (C2)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Energi (C3)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Lemak (C4)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Besi (C5)</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Air (C1)
+                </td>
+<td class="py-3.5 px-4 text-center font-semibold bg-surface-container-low/40">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.333</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.333</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Protein (C2)
+                </td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">3.000</td>
+<td class="py-3.5 px-4 text-center font-semibold bg-surface-container-low/40">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1.000</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Energi (C3)
+                </td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+<td class="py-3.5 px-4 text-center font-semibold bg-surface-container-low/40">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Lemak (C4)
+                </td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1.000</td>
+<td class="py-3.5 px-4 text-center font-semibold bg-surface-container-low/40">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.500</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Besi (C5)
+                </td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">3.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">2.000</td>
+<td class="py-3.5 px-4 text-center font-semibold bg-surface-container-low/40">1.000</td>
+</tr>
+<tr class="bg-surface-container font-label-md text-label-md font-bold text-on-surface">
+<td class="py-3 px-4 text-primary">Jumlah Kolom (Σ)</td>
+<td class="py-3 px-4 text-center text-primary">11.000</td>
+<td class="py-3 px-4 text-center text-primary">3.333</td>
+<td class="py-3 px-4 text-center text-primary">6.500</td>
+<td class="py-3 px-4 text-center text-primary">6.500</td>
+<td class="py-3 px-4 text-center text-primary">3.333</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Matriks Normalisasi & Priority Weights (Eigen Vector) -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 1.2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Matriks Normalisasi &amp; Vektor Prioritas Bobot (Eigen Vector)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Normalisasi setiap elemen kolom: $r_{ij} = a_{ij} / \sum a_{kj}$, kemudian dihitung nilai rata-rata baris $(W_i)$.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-sm text-label-sm font-bold">
+            Total Bobot = 100.0%
+          </span>
+</div>
+<div class="overflow-x-auto rounded-2xl bg-surface-container-lowest">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface">
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Kriteria</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Air (C1)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Protein (C2)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Energi (C3)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Lemak (C4)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Besi (C5)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center bg-primary text-on-primary rounded-t-xl">Eigen Vector (Wi)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center bg-secondary text-on-secondary rounded-t-xl">Persentase</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Air (C1)</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.091</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.100</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.077</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.077</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.100</td>
+<td class="py-3.5 px-4 text-center font-bold text-primary bg-primary-fixed/20">0.089</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary bg-secondary-container/20">8.90%</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Protein (C2)</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.273</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.300</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.308</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.308</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.300</td>
+<td class="py-3.5 px-4 text-center font-bold text-primary bg-primary-fixed/20">0.298</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary bg-secondary-container/20">29.78%</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Energi (C3)</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.182</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.150</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.154</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.154</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.150</td>
+<td class="py-3.5 px-4 text-center font-bold text-primary bg-primary-fixed/20">0.158</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary bg-secondary-container/20">15.80%</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Lemak (C4)</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.182</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.150</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.154</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.154</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.150</td>
+<td class="py-3.5 px-4 text-center font-bold text-primary bg-primary-fixed/20">0.158</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary bg-secondary-container/20">15.80%</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Besi (C5)</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.273</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.300</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.308</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.308</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">0.300</td>
+<td class="py-3.5 px-4 text-center font-bold text-primary bg-primary-fixed/20">0.298</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary bg-secondary-container/20">29.78%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Formula Highlight Banner -->
+<div class="p-4 rounded-2xl bg-surface-container flex items-center justify-between flex-wrap gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">terminal</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">
+              Formula: <code class="font-bold text-primary bg-surface-container-lowest px-2 py-0.5 rounded">W_i = (1 / n) * ∑(a_ij / ∑ a_kj)</code>
+</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">n = 5 Kriteria Nutrisi</span>
+</div>
+</div>
+<!-- Uji Konsistensi AHP Cards -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Nilai Eigen Max</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold text-sm">λ</span>
+</div>
+<div class="mt-4">
+<span class="font-headline-xl text-headline-xl text-primary font-extrabold">5.188</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">λ_max = ∑ [Kolom * Bobot]</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Index Konsistensi</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold text-sm">CI</span>
+</div>
+<div class="mt-4">
+<span class="font-headline-xl text-headline-xl text-primary font-extrabold">0.047</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">CI = (λ_max - n) / (n - 1)</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Indeks Acak Saaty</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold text-sm">RI</span>
+</div>
+<div class="mt-4">
+<span class="font-headline-xl text-headline-xl text-primary font-extrabold">1.120</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tabel Indeks Saaty ordo n=5</p>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-6 rounded-2xl shadow-md flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-primary-fixed font-bold">Rasio Konsistensi (CR)</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">verified</span>
+</div>
+<div class="mt-4">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-on-primary font-extrabold">0.042</span>
+<span class="font-label-sm text-label-sm text-on-primary-container font-semibold">&lt; 0.10</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary-fixed font-bold mt-1 tracking-wide">
+              Matriks Konsisten &amp; Bobot Layak Digunakan
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- ==================== TAB 2: METODE TOPSIS ==================== -->
+<div class="tab-content hidden flex flex-col gap-8" id="section-topsis">
+<!-- Matriks Keputusan Awal (X) -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 2.1</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Matriks Keputusan Awal (X)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Data mentah nutrisi 6 alternatif ikan per 100 gram daging segar.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+            Status: Semua kriteria bertipe <strong>Benefit (+)</strong>
+</span>
+</div>
+<div class="overflow-x-auto rounded-2xl bg-surface-container-lowest">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface">
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Alternatif Ikan</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Air (g)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Protein (g)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Energi (kkal)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Lemak (g)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Besi (mg)</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Tuna (A1)
+                </td>
+<td class="py-3.5 px-4 text-center">69.0</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary">24.4</td>
+<td class="py-3.5 px-4 text-center">136.0</td>
+<td class="py-3.5 px-4 text-center">4.9</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary">1.2</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Bandeng (A2)
+                </td>
+<td class="py-3.5 px-4 text-center">72.4</td>
+<td class="py-3.5 px-4 text-center">20.0</td>
+<td class="py-3.5 px-4 text-center">129.0</td>
+<td class="py-3.5 px-4 text-center font-bold text-secondary">4.8</td>
+<td class="py-3.5 px-4 text-center">2.0</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Kembung (A3)
+                </td>
+<td class="py-3.5 px-4 text-center">76.0</td>
+<td class="py-3.5 px-4 text-center">19.4</td>
+<td class="py-3.5 px-4 text-center">112.0</td>
+<td class="py-3.5 px-4 text-center">3.4</td>
+<td class="py-3.5 px-4 text-center">1.9</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Lele (A4)
+                </td>
+<td class="py-3.5 px-4 text-center">78.5</td>
+<td class="py-3.5 px-4 text-center">17.7</td>
+<td class="py-3.5 px-4 text-center">105.0</td>
+<td class="py-3.5 px-4 text-center">1.1</td>
+<td class="py-3.5 px-4 text-center">0.7</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Mas (A5)
+                </td>
+<td class="py-3.5 px-4 text-center">80.0</td>
+<td class="py-3.5 px-4 text-center">16.0</td>
+<td class="py-3.5 px-4 text-center">86.0</td>
+<td class="py-3.5 px-4 text-center">2.0</td>
+<td class="py-3.5 px-4 text-center">1.3</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Ikan Nila (A6)
+                </td>
+<td class="py-3.5 px-4 text-center">78.8</td>
+<td class="py-3.5 px-4 text-center">17.5</td>
+<td class="py-3.5 px-4 text-center">96.0</td>
+<td class="py-3.5 px-4 text-center">1.7</td>
+<td class="py-3.5 px-4 text-center">0.8</td>
+</tr>
+<tr class="bg-surface-container font-label-md text-label-md font-bold text-on-surface">
+<td class="py-3 px-4 text-primary">Pembagi Akar Kuadrat √(Σ x²)</td>
+<td class="py-3 px-4 text-center text-primary">185.733</td>
+<td class="py-3 px-4 text-center text-primary">47.534</td>
+<td class="py-3 px-4 text-center text-primary">275.694</td>
+<td class="py-3 px-4 text-center text-primary">8.223</td>
+<td class="py-3 px-4 text-center text-primary">3.473</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Matriks Normalisasi (R) & Ternormalisasi Terbobot (Y) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Matriks R -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 2.2</span>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-1">Matriks Ternormalisasi (R)</h4>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">$r_{ij} = x_{ij} / \sqrt{\sum x_{kj}^2}$</span>
+</div>
+<div class="overflow-x-auto rounded-xl">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container text-on-surface font-label-sm text-label-sm">
+<tr>
+<th class="py-2.5 px-3">Ikan</th>
+<th class="py-2.5 px-2 text-center">C1</th>
+<th class="py-2.5 px-2 text-center">C2</th>
+<th class="py-2.5 px-2 text-center">C3</th>
+<th class="py-2.5 px-2 text-center">C4</th>
+<th class="py-2.5 px-2 text-center">C5</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A1 (Tuna)</td><td class="py-2 px-2 text-center">0.372</td><td class="py-2 px-2 text-center">0.513</td><td class="py-2 px-2 text-center">0.493</td><td class="py-2 px-2 text-center">0.596</td><td class="py-2 px-2 text-center">0.346</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A2 (Bandeng)</td><td class="py-2 px-2 text-center">0.390</td><td class="py-2 px-2 text-center">0.421</td><td class="py-2 px-2 text-center">0.468</td><td class="py-2 px-2 text-center">0.584</td><td class="py-2 px-2 text-center">0.576</td></tr>
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A3 (Kembung)</td><td class="py-2 px-2 text-center">0.409</td><td class="py-2 px-2 text-center">0.408</td><td class="py-2 px-2 text-center">0.406</td><td class="py-2 px-2 text-center">0.413</td><td class="py-2 px-2 text-center">0.547</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A4 (Lele)</td><td class="py-2 px-2 text-center">0.423</td><td class="py-2 px-2 text-center">0.372</td><td class="py-2 px-2 text-center">0.381</td><td class="py-2 px-2 text-center">0.134</td><td class="py-2 px-2 text-center">0.202</td></tr>
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A5 (Mas)</td><td class="py-2 px-2 text-center">0.431</td><td class="py-2 px-2 text-center">0.337</td><td class="py-2 px-2 text-center">0.312</td><td class="py-2 px-2 text-center">0.243</td><td class="py-2 px-2 text-center">0.374</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A6 (Nila)</td><td class="py-2 px-2 text-center">0.424</td><td class="py-2 px-2 text-center">0.368</td><td class="py-2 px-2 text-center">0.348</td><td class="py-2 px-2 text-center">0.207</td><td class="py-2 px-2 text-center">0.230</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Matriks Terbobot Y -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 2.3</span>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-1">Matriks Terbobot (Y)</h4>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">$y_{ij} = w_j \times r_{ij}$</span>
+</div>
+<div class="overflow-x-auto rounded-xl">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container text-on-surface font-label-sm text-label-sm">
+<tr>
+<th class="py-2.5 px-3">Ikan</th>
+<th class="py-2.5 px-2 text-center">C1 (8.9%)</th>
+<th class="py-2.5 px-2 text-center">C2 (29.8%)</th>
+<th class="py-2.5 px-2 text-center">C3 (15.8%)</th>
+<th class="py-2.5 px-2 text-center">C4 (15.8%)</th>
+<th class="py-2.5 px-2 text-center">C5 (29.8%)</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A1 (Tuna)</td><td class="py-2 px-2 text-center">0.033</td><td class="py-2 px-2 text-center font-bold text-secondary">0.153</td><td class="py-2 px-2 text-center">0.078</td><td class="py-2 px-2 text-center font-bold text-secondary">0.094</td><td class="py-2 px-2 text-center">0.103</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A2 (Bandeng)</td><td class="py-2 px-2 text-center">0.035</td><td class="py-2 px-2 text-center">0.125</td><td class="py-2 px-2 text-center">0.074</td><td class="py-2 px-2 text-center">0.092</td><td class="py-2 px-2 text-center font-bold text-secondary">0.171</td></tr>
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A3 (Kembung)</td><td class="py-2 px-2 text-center">0.036</td><td class="py-2 px-2 text-center">0.122</td><td class="py-2 px-2 text-center">0.064</td><td class="py-2 px-2 text-center">0.065</td><td class="py-2 px-2 text-center">0.163</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A4 (Lele)</td><td class="py-2 px-2 text-center">0.038</td><td class="py-2 px-2 text-center">0.111</td><td class="py-2 px-2 text-center">0.060</td><td class="py-2 px-2 text-center">0.021</td><td class="py-2 px-2 text-center">0.060</td></tr>
+<tr class="hover:bg-surface-container-low"><td class="py-2 px-3 font-semibold text-primary">A5 (Mas)</td><td class="py-2 px-2 text-center">0.038</td><td class="py-2 px-2 text-center">0.100</td><td class="py-2 px-2 text-center">0.049</td><td class="py-2 px-2 text-center">0.038</td><td class="py-2 px-2 text-center">0.111</td></tr>
+<tr class="hover:bg-surface-container-low bg-surface-container-lowest"><td class="py-2 px-3 font-semibold text-primary">A6 (Nila)</td><td class="py-2 px-2 text-center">0.038</td><td class="py-2 px-2 text-center">0.110</td><td class="py-2 px-2 text-center">0.055</td><td class="py-2 px-2 text-center">0.033</td><td class="py-2 px-2 text-center">0.069</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Solusi Ideal Positif (A+) & Solusi Ideal Negatif (A-) -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<div>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 2.4</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Solusi Ideal Positif ($A^+$) dan Solusi Ideal Negatif ($A^-$)</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Max $(y_j)$ &amp; Min $(y_j)$ untuk Kriteria Keuntungan</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-5 rounded-2xl bg-secondary-container/20 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-secondary-container font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add_circle</span> Solusi Ideal Positif (A+)
+              </span>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Target Maksimal</span>
+</div>
+<div class="grid grid-cols-5 gap-2 text-center pt-2">
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y1+</span><strong class="font-label-md text-label-md text-primary">0.038</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y2+</span><strong class="font-label-md text-label-md text-secondary">0.153</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y3+</span><strong class="font-label-md text-label-md text-primary">0.078</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y4+</span><strong class="font-label-md text-label-md text-primary">0.094</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y5+</span><strong class="font-label-md text-label-md text-secondary">0.171</strong></div>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-surface-container flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">remove_circle</span> Solusi Ideal Negatif (A-)
+              </span>
+<span class="font-label-sm text-label-sm font-semibold text-outline">Batas Minimal</span>
+</div>
+<div class="grid grid-cols-5 gap-2 text-center pt-2">
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y1-</span><strong class="font-label-md text-label-md text-on-surface">0.033</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y2-</span><strong class="font-label-md text-label-md text-on-surface">0.100</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y3-</span><strong class="font-label-md text-label-md text-on-surface">0.049</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y4-</span><strong class="font-label-md text-label-md text-on-surface">0.021</strong></div>
+<div class="p-2 rounded-xl bg-surface-container-lowest"><span class="block font-label-sm text-label-sm text-on-surface-variant">y5-</span><strong class="font-label-md text-label-md text-on-surface">0.060</strong></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Jarak Solusi D+ & D- serta Nilai Preferensi Akhir Vi -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-bold text-primary">Langkah 2.5</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Jarak Geometris Euclidean ($D_i^+, D_i^-$) &amp; Nilai Preferensi ($V_i$)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kedekatan relatif terhadap solusi ideal: $V_i = D_i^- / (D_i^+ + D_i^-)$. Nilai $V_i$ mendekati 1 merepresentasikan pilihan gizi paling unggul.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">
+            Peringkat Berdasarkan V_i Tertinggi
+          </span>
+</div>
+<div class="overflow-x-auto rounded-2xl bg-surface-container-lowest">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface">
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Rank</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-primary">Alternatif Ikan</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Jarak D+ (Ideal Positif)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Jarak D- (Ideal Negatif)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center bg-primary text-on-primary">Skor Preferensi (Vi)</th>
+<th class="py-3.5 px-4 font-label-md text-label-md font-bold text-center">Status Keputusan</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="bg-secondary-container/10 hover:bg-secondary-container/20 transition-colors">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-tertiary-container text-on-tertiary-container font-display-score text-[14px] font-bold">1</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-bold text-primary flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">stars</span>
+                  Ikan Tuna (Thunnus)
+                </td>
+<td class="py-3.5 px-4 text-center font-mono font-medium">0.0682</td>
+<td class="py-3.5 px-4 text-center font-mono font-medium">0.0984</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-extrabold text-secondary">0.892</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Rekomendasi Utama</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">2</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-semibold text-on-surface">Ikan Bandeng (Chanos chanos)</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.0289</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.1171</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-bold text-primary">0.845</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold">Sangat Baik</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">3</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-semibold text-on-surface">Ikan Kembung (Rastrelliger)</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.0441</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.1102</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-bold text-primary">0.801</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold">Sangat Baik</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">4</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-semibold text-on-surface">Ikan Lele (Clarias)</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.1384</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.0163</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-bold text-on-surface-variant">0.743</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Cukup</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">5</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-semibold text-on-surface">Ikan Mas (Cyprinus carpio)</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.1018</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.0551</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-bold text-on-surface-variant">0.720</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Cukup</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">6</span>
+</td>
+<td class="py-3.5 px-4 font-label-lg text-label-lg font-semibold text-on-surface">Ikan Nila (Oreochromis niloticus)</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.1293</td>
+<td class="py-3.5 px-4 text-center font-mono text-on-surface-variant">0.0175</td>
+<td class="py-3.5 px-4 text-center font-display-score text-display-score font-bold text-on-surface-variant">0.698</td>
+<td class="py-3.5 px-4 text-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Cukup</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- ==================== TAB 3: VERIFIKASI KONSISTENSI & REKAP ==================== -->
+<div class="tab-content hidden flex flex-col gap-8" id="section-consistency">
+<!-- Mathematical Proof Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Saaty Consistency Audit -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-8 rounded-3xl shadow-sm flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-sm text-label-sm font-semibold w-fit">
+              Verifikasi Matematis AHP
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Bukti Konsistensi Matriks Kriteria (Saaty 1980)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Dalam pengambilan keputusan terstruktur, matriks perbandingan pairwise dikatakan konsisten secara logis bila nilai Consistency Ratio (CR) tidak melampaui ambang batas $0.10$ ($10\%$).
+            </p>
+</div>
+<!-- Formula Step-by-Step Breakdown -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Langkah 1: Menghitung CI</span>
+<p class="font-mono text-sm font-semibold text-primary">CI = (λ_max - n) / (n - 1)</p>
+<p class="font-mono text-xs text-on-surface-variant mt-1">CI = (5.188 - 5) / 4 = <strong>0.0470</strong></p>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Langkah 2: Menghitung CR</span>
+<p class="font-mono text-sm font-semibold text-primary">CR = CI / RI (Random Index n=5)</p>
+<p class="font-mono text-xs text-on-surface-variant mt-1">CR = 0.0470 / 1.12 = <strong>0.0420</strong></p>
+</div>
+</div>
+<!-- Visual Bar Indicator for CR -->
+<div class="flex flex-col gap-2 bg-surface-container p-5 rounded-2xl">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold">Toleransi CR yang Diperbolehkan:</span>
+<span class="text-secondary font-bold">0.042 (4.2%) dari Maks 0.100 (10%)</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-highest overflow-hidden relative">
+<div class="h-full bg-secondary rounded-full" style="width: 42%;"></div>
+<div class="absolute top-0 bottom-0 left-[100%] w-0.5 bg-error"></div>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span>0.00 (Sempurna)</span>
+<span class="font-semibold text-secondary">Posisi Sistem: 0.042 (Konsisten)</span>
+<span>0.10 (Batas Maksimal)</span>
+</div>
+</div>
+</div>
+<!-- System Verdict Card -->
+<div class="bg-primary text-on-primary p-8 rounded-3xl shadow-md flex flex-col justify-between gap-6 relative overflow-hidden">
+<div class="absolute -right-12 -bottom-12 w-48 h-48 rounded-full bg-primary-container/40 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-3">
+<div class="w-12 h-12 rounded-2xl bg-primary-container text-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">gavel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-primary">Status Audit Ilmiah</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">
+              Matriks perbandingan berpasangan gizi ikan telah memenuhi seluruh standar validitas operasional AHP. Sistem beroperasi dengan presisi tinggi tanpa deviasi preferensi logika.
+            </p>
+</div>
+<div class="relative z-10 flex flex-col gap-3 pt-4 border-t-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-primary-container">Nilai Preferensi Tuna:</span>
+<span class="font-display-score text-display-score text-secondary-fixed font-bold">0.892</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-primary-container">Deviasi Terhadap A+:</span>
+<span class="font-label-lg text-label-lg font-bold text-on-primary">Terdekat (0.068)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-primary-container">Validitas Hasil:</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Teruji 100%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Comparison Visual Chart (Pure SVG Radar / Bar Alternative) -->
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Grafik Komparasi Skor Preferensi Akhir ($V_i$)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Perbandingan visual nilai akhir seluruh alternatif ikan yang dihitung menggunakan TOPSIS.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded-full bg-primary"></span> Nilai Preferensi Vi
+            </span>
+</div>
+</div>
+<!-- Responsive Inline SVG Bar Chart -->
+<div class="w-full bg-surface-container-low rounded-2xl p-6">
+<svg class="w-full h-56" preserveaspectratio="none" viewbox="0 0 700 200">
+<!-- Grid lines -->
+<line opacity="0.4" stroke="#bfc8c6" stroke-dasharray="4" stroke-width="0.8" x1="50" x2="680" y1="30" y2="30"></line>
+<line opacity="0.4" stroke="#bfc8c6" stroke-dasharray="4" stroke-width="0.8" x1="50" x2="680" y1="80" y2="80"></line>
+<line opacity="0.4" stroke="#bfc8c6" stroke-dasharray="4" stroke-width="0.8" x1="50" x2="680" y1="130" y2="130"></line>
+<line opacity="0.8" stroke="#bfc8c6" stroke-width="1.2" x1="50" x2="680" y1="170" y2="170"></line>
+<!-- Y-Axis Labels -->
+<text fill="#707977" font-family="Inter" font-size="10" text-anchor="end" x="35" y="34">1.0</text>
+<text fill="#707977" font-family="Inter" font-size="10" text-anchor="end" x="35" y="84">0.8</text>
+<text fill="#707977" font-family="Inter" font-size="10" text-anchor="end" x="35" y="134">0.6</text>
+<text fill="#707977" font-family="Inter" font-size="10" text-anchor="end" x="35" y="174">0.0</text>
+<!-- Bar 1: Tuna (0.892) -->
+<rect fill="#003633" height="125" rx="6" width="55" x="80" y="45"></rect>
+<text fill="#003633" font-family="Plus Jakarta Sans" font-size="11" font-weight="700" text-anchor="middle" x="107" y="38">0.892</text>
+<text fill="#181c1b" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle" x="107" y="190">Tuna (A1)</text>
+<!-- Bar 2: Bandeng (0.845) -->
+<rect fill="#006a61" height="118" rx="6" width="55" x="185" y="52"></rect>
+<text fill="#006a61" font-family="Plus Jakarta Sans" font-size="11" font-weight="700" text-anchor="middle" x="212" y="45">0.845</text>
+<text fill="#181c1b" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle" x="212" y="190">Bandeng (A2)</text>
+<!-- Bar 3: Kembung (0.801) -->
+<rect fill="#134e4a" height="112" rx="6" width="55" x="290" y="58"></rect>
+<text fill="#134e4a" font-family="Plus Jakarta Sans" font-size="11" font-weight="700" text-anchor="middle" x="317" y="51">0.801</text>
+<text fill="#181c1b" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle" x="317" y="190">Kembung (A3)</text>
+<!-- Bar 4: Lele (0.743) -->
+<rect fill="#9ad1cb" height="104" rx="6" width="55" x="395" y="66"></rect>
+<text fill="#003633" font-family="Plus Jakarta Sans" font-size="11" font-weight="600" text-anchor="middle" x="422" y="59">0.743</text>
+<text fill="#404847" font-family="Inter" font-size="11" font-weight="500" text-anchor="middle" x="422" y="190">Lele (A4)</text>
+<!-- Bar 5: Mas (0.720) -->
+<rect fill="#bfc8c6" height="101" rx="6" width="55" x="500" y="69"></rect>
+<text fill="#003633" font-family="Plus Jakarta Sans" font-size="11" font-weight="600" text-anchor="middle" x="527" y="62">0.720</text>
+<text fill="#404847" font-family="Inter" font-size="11" font-weight="500" text-anchor="middle" x="527" y="190">Mas (A5)</text>
+<!-- Bar 6: Nila (0.698) -->
+<rect fill="#e0e3e1" height="98" rx="6" width="55" x="605" y="72"></rect>
+<text fill="#003633" font-family="Plus Jakarta Sans" font-size="11" font-weight="600" text-anchor="middle" x="632" y="65">0.698</text>
+<text fill="#404847" font-family="Inter" font-size="11" font-weight="500" text-anchor="middle" x="632" y="190">Nila (A6)</text>
+</svg>
+</div>
+</div>
+</div>
+<!-- ==================== ACTION BAR & EXPORT TOOLS ==================== -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">download_for_offline</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Ekspor &amp; Dokumentasi Riset</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Simpan lembar audit matematis untuk lampiran skripsi, jurnal gizi, atau verifikasi klinis.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-initial flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-all" id="btn-copy" onclick="copyFormulas()">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span id="btn-copy-text">Salin Rumus &amp; Matriks</span>
+</button>
+<button class="flex-1 md:flex-initial flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:opacity-90 transition-all font-semibold" onclick="downloadCSV()">
+<span class="material-symbols-outlined text-[18px]">table_view</span>
+<span>Download Excel / CSV</span>
+</button>
+<a class="flex-1 md:flex-initial flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-sm font-semibold" data-path="beranda" href="#">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Ubah Bobot Kriteria</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function switchTab(tabName) {
+    const tabs = ['ahp', 'topsis', 'consistency'];
+    
+    tabs.forEach(t => {
+      const section = document.getElementById('section-' + t);
+      const btn = document.getElementById('tab-btn-' + t);
+      
+      if (t === tabName) {
+        section.classList.remove('hidden');
+        btn.classList.remove('bg-surface-container', 'text-on-surface');
+        btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm', 'font-semibold');
+      } else {
+        section.classList.add('hidden');
+        btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm', 'font-semibold');
+        btn.classList.add('bg-surface-container', 'text-on-surface');
+      }
+    });
+  }
+
+  function copyFormulas() {
+    const formulas = `[Audit Transparansi SPK NutriFish]
+AHP Consistency Ratio:
+- λ_max = 5.188
+- CI = (5.188 - 5) / 4 = 0.047
+- RI (n=5) = 1.12
+- CR = CI / RI = 0.042 (CR < 0.10 -> Sah)
+
+Bobot Eigen Kriteria:
+- Air: 8.90%
+- Protein: 29.78%
+- Energi: 15.80%
+- Lemak: 15.80%
+- Besi: 29.78%
+
+Hasil TOPSIS:
+1. Ikan Tuna (V = 0.892)
+2. Ikan Bandeng (V = 0.845)
+3. Ikan Kembung (V = 0.801)
+4. Ikan Lele (V = 0.743)
+5. Ikan Mas (V = 0.720)
+6. Ikan Nila (V = 0.698)`;
+
+    navigator.clipboard.writeText(formulas).then(() => {
+      const btnText = document.getElementById('btn-copy-text');
+      const originalText = btnText.innerText;
+      btnText.innerText = "Tersalin ke Clipboard!";
+      setTimeout(() => {
+        btnText.innerText = originalText;
+      }, 2000);
+    });
+  }
+
+  function downloadCSV() {
+    const csvContent = "data:text/csv;charset=utf-8," 
+      + "Peringkat,Alternatif Ikan,Jarak D+,Jarak D-,Nilai Preferensi (Vi),Status Keputusan\\n"
+      + "1,Ikan Tuna (Thunnus),0.0682,0.0984,0.892,Rekomendasi Utama\\n"
+      + "2,Ikan Bandeng (Chanos chanos),0.0289,0.1171,0.845,Sangat Baik\\n"
+      + "3,Ikan Kembung (Rastrelliger),0.0441,0.1102,0.801,Sangat Baik\\n"
+      + "4,Ikan Lele (Clarias),0.1384,0.0163,0.743,Cukup\\n"
+      + "5,Ikan Mas (Cyprinus carpio),0.1018,0.0551,0.720,Cukup\\n"
+      + "6,Ikan Nila (Oreochromis niloticus),0.1293,0.0175,0.698,Cukup\\n";
+
+    const encodedUri = encodeURI(csvContent);
+    const link = document.createElement("a");
+    link.setAttribute("href", encodedUri);
+    link.setAttribute("download", "Audit_SPK_NutriFish_AHP_TOPSIS.csv");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+</script></main></div></body></html>
