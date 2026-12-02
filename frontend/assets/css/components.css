@@ -149,3 +149,52 @@
 .fish-art {
   height: 250px !important;
 }
+.detail-page, .history-page { overflow-x: hidden; }
+
+#clear-history {
+  height: 44px;
+  border: 0;
+  border-radius: 9px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  background: #edf1ef;
+  color: #003633;
+}
+
+@media (max-width: 768px) {
+  .fish-detail-hero > *, .detail-insights > *, .history-card > * { min-width: 0; }
+
+  .fish-detail-hero, .detail-insights, .distance-grid,
+  .history-card, .history-summary {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .nutrition-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .detail-rank, .recommend-badge, .topsis-score, .page-section-heading {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .detail-visual, .fish-art, .topsis-score { width: 100%; max-width: 100%; }
+  .fish-art svg { max-width: 100%; height: auto; }
+  .detail-actions > * { width: 100%; }
+
+  .history-fish {
+    width: 110px !important;
+    height: 80px !important;
+    min-height: 0 !important;
+    margin: 0 auto;
+    display: grid;
+    place-items: center;
+  }
+  .history-fish svg { width: 90px; height: auto; }
+  .history-tags { justify-content: center; flex-wrap: wrap; }
+  .history-toolbar select { width: 100%; }
+  #clear-history { width: 100%; justify-content: center; }
+}

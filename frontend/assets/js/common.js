@@ -156,3 +156,25 @@ window.renderParameterBar = (weights) => {
     <em>Skala Prioritas</em>
   `;
 };
+
+document.addEventListener('DOMContentLoaded', () => {
+  const sidebar = document.querySelector('.sidebar');
+  if (!sidebar) return;
+
+  const tutup = () => {
+    sidebar.classList.remove('open');
+    document.body.classList.remove('menu-open');
+  };
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'sidebar-close';
+  btn.setAttribute('aria-label', 'Tutup menu');
+  btn.innerHTML = '&times;';
+  btn.addEventListener('click', tutup);
+  sidebar.appendChild(btn);
+
+  document.querySelector('.content')?.addEventListener('click', () => {
+    if (sidebar.classList.contains('open') && window.innerWidth <= 760) tutup();
+  });
+});

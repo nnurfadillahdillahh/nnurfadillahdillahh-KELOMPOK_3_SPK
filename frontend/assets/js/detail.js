@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <span><i></i>Metode TOPSIS Optimal</span>
       </div>
       <h1>${fish.nama}</h1>
-      <p class="scientific-name">Ikan Konsumsi · <em>${fish.nama_ilmiah || "-"}</em></p>
+      <p class="scientific-name">Ikan Konsumsi${fish.nama_ilmiah ? ` · <em>${fish.nama_ilmiah}</em>` : ""}</p>
       <p class="detail-description">Profil nutrisi lengkap alternatif terpilih berdasarkan perhitungan AHP-TOPSIS.</p>
       <div class="recommend-badge">
         <span class="material-symbols-outlined">verified</span>
