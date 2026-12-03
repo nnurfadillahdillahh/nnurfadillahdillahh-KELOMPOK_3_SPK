@@ -198,3 +198,34 @@
   .history-toolbar select { width: 100%; }
   #clear-history { width: 100%; justify-content: center; }
 }
+body { border-top: 6px solid red; } /* tes sementara */
+
+@media (max-width: 768px) {
+  .detail-page, .history-page { overflow-x: hidden; }
+
+  .detail-page *, .history-page * {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .fish-detail-hero, .detail-insights, .distance-grid,
+  .history-card, .history-summary {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .nutrition-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .detail-rank, .recommend-badge, .topsis-score,
+  .page-section-heading, .insight-title {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .fish-art svg, .history-fish svg { width: 100%; height: auto; }
+  .history-fish { width: 110px; height: 80px; margin: 0 auto; }
+  .history-tags { justify-content: center; flex-wrap: wrap; }
+  .detail-actions > * { width: 100%; }
+  #clear-history { width: 100%; justify-content: center; }
+}
