@@ -198,7 +198,7 @@
   .history-toolbar select { width: 100%; }
   #clear-history { width: 100%; justify-content: center; }
 }
-body { border-top: 6px solid red; } /* tes sementara */
+
 
 @media (max-width: 768px) {
   .detail-page, .history-page { overflow-x: hidden; }
