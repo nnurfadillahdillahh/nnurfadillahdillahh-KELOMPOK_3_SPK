@@ -1,6 +1,4 @@
-/* ============================================================
-   NutriFish SPK — Logika Halaman Detail Ikan (?id=tuna)
-   ============================================================ */
+
 document.addEventListener("DOMContentLoaded", () => {
   const result = NF.getResult();
   if (!result) {
