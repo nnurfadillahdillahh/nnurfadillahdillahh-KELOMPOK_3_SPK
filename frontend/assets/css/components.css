@@ -1,8 +1,4 @@
-/* ============================================================
-   NutriFish SPK — Reusable Components
-   ============================================================ */
 
-/* ---------- Toast ---------- */
 .ntf-toast {
   position: fixed;
   bottom: 24px;
@@ -35,7 +31,6 @@
 .ntf-toast[data-type="error"] .material-symbols-outlined { color: #ef4444; }
 .ntf-toast[data-type="warning"] .material-symbols-outlined { color: #f59e0b; }
 
-/* ---------- SVG Fish ---------- */
 .fish-svg {
   display: block;
   animation: floatFish 6s ease-in-out infinite;
@@ -45,7 +40,6 @@
   50%      { transform: translateY(-8px) rotate(2deg); }
 }
 
-/* ---------- Weight chips ---------- */
 .weight-chips {
   display: flex;
   flex-wrap: wrap;
@@ -73,7 +67,7 @@
   opacity: .7;
 }
 
-/* ---------- CR Warning ---------- */
+
 .cr-warning {
   margin: 12px 0;
   padding: 12px 16px;
@@ -87,7 +81,6 @@
   gap: 8px;
 }
 
-/* ---------- Empty state ---------- */
 .empty-state {
   padding: 40px 20px;
   text-align: center;
@@ -107,22 +100,16 @@
   text-decoration: none;
 }
 
-/* ---------- Sync banner (hide lama) ---------- */
 .sync-banner { display: none !important; }
-/* Sembunyikan peringatan CR secara paksa */
 #cr-warning { display: none !important; }
 
-/* ==========================================
-   PERBAIKAN TOTAL UKURAN GAMBAR (ANTI GEPENG)
-   ========================================== */
 
-/* Memaksa semua wadah gambar punya ukuran yang sama */
 .fish-image, .big-fish, .fish-art, .history-fish {
-  height: 160px !important; /* Kunci tingginya agar seragam */
+  height: 160px !important; 
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  background: #f7faf8 !important; /* Latar belakang putih kehijauan */
+  background: #f7faf8 !important; 
   overflow: hidden !important;
   border-radius: 12px;
   padding: 10px;
